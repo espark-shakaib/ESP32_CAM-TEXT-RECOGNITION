@@ -1,0 +1,13 @@
+# Target labels
+ bootloader
+# Source files and their labels
+F:/Shakaib/eSpark Consulting Group/ESP32-CAM-ESP-IDF-Live-Streaming-Web-Server-main/build/CMakeFiles/bootloader
+F:/Shakaib/eSpark Consulting Group/ESP32-CAM-ESP-IDF-Live-Streaming-Web-Server-main/build/CMakeFiles/bootloader.rule
+F:/Shakaib/eSpark Consulting Group/ESP32-CAM-ESP-IDF-Live-Streaming-Web-Server-main/build/CMakeFiles/bootloader-complete.rule
+F:/Shakaib/eSpark Consulting Group/ESP32-CAM-ESP-IDF-Live-Streaming-Web-Server-main/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule
+F:/Shakaib/eSpark Consulting Group/ESP32-CAM-ESP-IDF-Live-Streaming-Web-Server-main/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule
+F:/Shakaib/eSpark Consulting Group/ESP32-CAM-ESP-IDF-Live-Streaming-Web-Server-main/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule
+F:/Shakaib/eSpark Consulting Group/ESP32-CAM-ESP-IDF-Live-Streaming-Web-Server-main/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule
+F:/Shakaib/eSpark Consulting Group/ESP32-CAM-ESP-IDF-Live-Streaming-Web-Server-main/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule
+F:/Shakaib/eSpark Consulting Group/ESP32-CAM-ESP-IDF-Live-Streaming-Web-Server-main/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule
+F:/Shakaib/eSpark Consulting Group/ESP32-CAM-ESP-IDF-Live-Streaming-Web-Server-main/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule
